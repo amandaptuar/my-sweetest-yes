@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,79 +6,81 @@
 
 @layer base {
   :root {
-    --background: 340 100% 97%;
-    --foreground: 340 40% 25%;
+    --background: 270 50% 98%;
+    --foreground: 270 30% 15%;
 
-    --card: 340 100% 99%;
-    --card-foreground: 340 40% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 270 30% 15%;
 
-    --popover: 340 100% 99%;
-    --popover-foreground: 340 40% 25%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 270 30% 15%;
 
-    --primary: 340 82% 65%;
+    --primary: 330 85% 60%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 280 60% 85%;
-    --secondary-foreground: 280 40% 30%;
+    --secondary: 200 80% 70%;
+    --secondary-foreground: 200 80% 15%;
 
-    --muted: 340 30% 92%;
-    --muted-foreground: 340 20% 50%;
+    --muted: 270 20% 92%;
+    --muted-foreground: 270 15% 45%;
 
-    --accent: 20 90% 80%;
-    --accent-foreground: 20 60% 30%;
+    --accent: 45 100% 65%;
+    --accent-foreground: 45 60% 20%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 340 40% 88%;
-    --input: 340 40% 88%;
-    --ring: 340 82% 65%;
+    --border: 270 30% 88%;
+    --input: 270 30% 88%;
+    --ring: 330 85% 60%;
 
-    --radius: 1rem;
+    --radius: 1.25rem;
 
-    /* Custom romantic colors */
-    --rose: 340 82% 65%;
-    --rose-light: 340 100% 90%;
-    --lavender: 280 60% 75%;
-    --lavender-light: 280 80% 92%;
-    --peach: 20 90% 80%;
-    --peach-light: 20 100% 92%;
-    --cream: 40 100% 97%;
+    /* Custom dreamy colors */
+    --coral: 10 90% 65%;
+    --coral-light: 10 100% 90%;
+    --sky: 200 80% 70%;
+    --sky-light: 200 90% 92%;
+    --gold: 45 100% 65%;
+    --gold-light: 45 100% 90%;
+    --violet: 270 70% 70%;
+    --violet-light: 270 80% 95%;
 
     /* Gradients */
-    --gradient-romantic: linear-gradient(135deg, hsl(340, 100%, 95%) 0%, hsl(280, 80%, 92%) 50%, hsl(20, 100%, 92%) 100%);
-    --gradient-button: linear-gradient(135deg, hsl(340, 82%, 65%) 0%, hsl(340, 82%, 55%) 100%);
-    --gradient-button-hover: linear-gradient(135deg, hsl(340, 82%, 60%) 0%, hsl(340, 82%, 50%) 100%);
-    --gradient-heart: linear-gradient(135deg, hsl(340, 82%, 70%) 0%, hsl(340, 82%, 55%) 100%);
+    --gradient-dreamy: linear-gradient(135deg, hsl(270, 80%, 96%) 0%, hsl(330, 85%, 94%) 35%, hsl(200, 90%, 94%) 70%, hsl(45, 100%, 95%) 100%);
+    --gradient-button: linear-gradient(135deg, hsl(330, 85%, 60%) 0%, hsl(10, 90%, 65%) 100%);
+    --gradient-button-hover: linear-gradient(135deg, hsl(330, 85%, 55%) 0%, hsl(10, 90%, 60%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(330, 85%, 65%) 0%, hsl(270, 70%, 70%) 100%);
 
     /* Shadows */
-    --shadow-soft: 0 4px 20px -5px hsl(340 82% 65% / 0.3);
-    --shadow-glow: 0 0 30px hsl(340 82% 65% / 0.4);
-    --shadow-card: 0 10px 40px -10px hsl(340 30% 50% / 0.15);
+    --shadow-soft: 0 8px 32px -8px hsl(330 85% 60% / 0.25);
+    --shadow-glow: 0 0 40px hsl(330 85% 60% / 0.35);
+    --shadow-card: 0 20px 60px -20px hsl(270 50% 30% / 0.12);
+    --shadow-float: 0 25px 50px -12px hsl(330 85% 60% / 0.2);
 
     /* Font families */
-    --font-display: 'Dancing Script', cursive;
-    --font-body: 'Quicksand', sans-serif;
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Nunito', sans-serif;
   }
 
   .dark {
-    --background: 340 30% 10%;
-    --foreground: 340 20% 95%;
-    --card: 340 30% 12%;
-    --card-foreground: 340 20% 95%;
-    --popover: 340 30% 12%;
-    --popover-foreground: 340 20% 95%;
-    --primary: 340 82% 65%;
+    --background: 270 30% 8%;
+    --foreground: 270 20% 95%;
+    --card: 270 30% 10%;
+    --card-foreground: 270 20% 95%;
+    --popover: 270 30% 10%;
+    --popover-foreground: 270 20% 95%;
+    --primary: 330 85% 60%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 280 40% 25%;
-    --secondary-foreground: 280 60% 90%;
-    --muted: 340 20% 20%;
-    --muted-foreground: 340 20% 70%;
-    --accent: 20 60% 30%;
-    --accent-foreground: 20 90% 90%;
-    --border: 340 20% 20%;
-    --input: 340 20% 20%;
-    --ring: 340 82% 65%;
+    --secondary: 200 60% 25%;
+    --secondary-foreground: 200 80% 90%;
+    --muted: 270 20% 18%;
+    --muted-foreground: 270 15% 65%;
+    --accent: 45 80% 30%;
+    --accent-foreground: 45 100% 90%;
+    --border: 270 20% 18%;
+    --input: 270 20% 18%;
+    --ring: 330 85% 60%;
   }
 }
 
@@ -107,8 +109,8 @@
     font-family: var(--font-body);
   }
 
-  .gradient-romantic {
-    background: var(--gradient-romantic);
+  .gradient-dreamy {
+    background: var(--gradient-dreamy);
   }
 
   .gradient-button {
@@ -126,163 +128,257 @@
   .shadow-card {
     box-shadow: var(--shadow-card);
   }
+
+  .shadow-float {
+    box-shadow: var(--shadow-float);
+  }
+
+  .glass-card {
+    background: hsl(0 0% 100% / 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(270 30% 88% / 0.5);
+  }
 }
 
-/* Heart floating animation */
-@keyframes float-heart {
+/* Star twinkle animation */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes float-up {
   0% {
-    transform: translateY(100vh) rotate(0deg) scale(0);
+    transform: translateY(100vh) rotate(0deg);
     opacity: 0;
   }
   10% {
     opacity: 1;
-    transform: translateY(90vh) rotate(10deg) scale(1);
   }
   90% {
-    opacity: 0.8;
+    opacity: 0.6;
   }
   100% {
-    transform: translateY(-10vh) rotate(360deg) scale(0.5);
+    transform: translateY(-20vh) rotate(180deg);
     opacity: 0;
   }
 }
 
-@keyframes pulse-heart {
-  0%, 100% {
-    transform: scale(1);
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
   }
-  50% {
-    transform: scale(1.1);
+  100% {
+    background-position: 200% 0;
   }
 }
 
-@keyframes bounce-soft {
+@keyframes gentle-float {
   0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-15px) rotate(3deg);
+  }
+  66% {
+    transform: translateY(-8px) rotate(-2deg);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px hsl(330 85% 60% / 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px hsl(330 85% 60% / 0.6);
+  }
+}
+
+@keyframes bounce-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) translateY(50px);
+  }
+  50% {
+    transform: scale(1.05) translateY(-10px);
+  }
+  70% {
+    transform: scale(0.95) translateY(5px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes slide-up-fade {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
     transform: translateY(0);
   }
-  50% {
-    transform: translateY(-10px);
-  }
 }
 
-@keyframes wiggle {
+@keyframes heartbeat {
   0%, 100% {
-    transform: rotate(-3deg);
+    transform: scale(1);
   }
-  50% {
-    transform: rotate(3deg);
+  14% {
+    transform: scale(1.15);
   }
-}
-
-@keyframes sparkle {
-  0%, 100% {
-    opacity: 0;
-    transform: scale(0);
+  28% {
+    transform: scale(1);
   }
-  50% {
-    opacity: 1;
+  42% {
+    transform: scale(1.15);
+  }
+  70% {
     transform: scale(1);
   }
 }
 
-@keyframes fade-in-up {
-  0% {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes scale-in {
-  0% {
-    opacity: 0;
-    transform: scale(0.8);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes heart-burst {
-  0% {
-    transform: scale(0) rotate(0deg);
-    opacity: 1;
-  }
-  50% {
-    transform: scale(1.5) rotate(180deg);
-    opacity: 1;
-  }
-  100% {
-    transform: scale(2) rotate(360deg);
-    opacity: 0;
-  }
-}
-
-@keyframes gift-shake {
+@keyframes wiggle-dance {
   0%, 100% {
-    transform: rotate(0deg);
+    transform: rotate(-5deg) scale(1);
   }
   25% {
-    transform: rotate(-5deg);
+    transform: rotate(5deg) scale(1.05);
+  }
+  50% {
+    transform: rotate(-5deg) scale(1);
   }
   75% {
-    transform: rotate(5deg);
+    transform: rotate(5deg) scale(1.05);
   }
 }
 
-@keyframes countdown-pulse {
-  0%, 100% {
-    transform: scale(1);
+@keyframes sparkle-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(0deg);
   }
   50% {
-    transform: scale(1.05);
+    opacity: 1;
+    transform: scale(1.2) rotate(180deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100%) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes gift-bounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-15px) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+}
+
+@keyframes countdown-flip {
+  0%, 100% {
+    transform: perspective(400px) rotateX(0deg);
+  }
+  50% {
+    transform: perspective(400px) rotateX(10deg);
+  }
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
   }
 }
 
 /* Animation utilities */
-.animate-float-heart {
-  animation: float-heart 8s ease-in-out infinite;
+.animate-twinkle {
+  animation: twinkle 2s ease-in-out infinite;
 }
 
-.animate-pulse-heart {
-  animation: pulse-heart 1.5s ease-in-out infinite;
+.animate-float-up {
+  animation: float-up 12s linear infinite;
 }
 
-.animate-bounce-soft {
-  animation: bounce-soft 2s ease-in-out infinite;
+.animate-shimmer {
+  animation: shimmer 3s linear infinite;
+  background: linear-gradient(90deg, transparent, hsl(330 85% 60% / 0.3), transparent);
+  background-size: 200% 100%;
 }
 
-.animate-wiggle {
-  animation: wiggle 0.5s ease-in-out infinite;
+.animate-gentle-float {
+  animation: gentle-float 4s ease-in-out infinite;
 }
 
-.animate-fade-in-up {
-  animation: fade-in-up 0.6s ease-out forwards;
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
 }
 
-.animate-scale-in {
-  animation: scale-in 0.5s ease-out forwards;
+.animate-bounce-in {
+  animation: bounce-in 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
 }
 
-.animate-heart-burst {
-  animation: heart-burst 0.8s ease-out forwards;
+.animate-slide-up-fade {
+  animation: slide-up-fade 0.6s ease-out forwards;
 }
 
-.animate-gift-shake {
-  animation: gift-shake 0.5s ease-in-out infinite;
+.animate-heartbeat {
+  animation: heartbeat 1.5s ease-in-out infinite;
 }
 
-.animate-countdown-pulse {
-  animation: countdown-pulse 1s ease-in-out infinite;
+.animate-wiggle-dance {
+  animation: wiggle-dance 0.6s ease-in-out infinite;
+}
+
+.animate-sparkle-pop {
+  animation: sparkle-pop 1s ease-out forwards;
+}
+
+.animate-gift-bounce {
+  animation: gift-bounce 1s ease-in-out infinite;
+}
+
+.animate-countdown-flip {
+  animation: countdown-flip 1s ease-in-out infinite;
+}
+
+.animate-gradient-shift {
+  animation: gradient-shift 3s ease infinite;
+  background-size: 200% 200%;
 }
 
 /* Stagger animations */
-.stagger-1 { animation-delay: 0.1s; }
-.stagger-2 { animation-delay: 0.2s; }
-.stagger-3 { animation-delay: 0.3s; }
-.stagger-4 { animation-delay: 0.4s; }
-.stagger-5 { animation-delay: 0.5s; }
+.stagger-1 { animation-delay: 0.1s; opacity: 0; }
+.stagger-2 { animation-delay: 0.2s; opacity: 0; }
+.stagger-3 { animation-delay: 0.3s; opacity: 0; }
+.stagger-4 { animation-delay: 0.4s; opacity: 0; }
+.stagger-5 { animation-delay: 0.5s; opacity: 0; }
+.stagger-6 { animation-delay: 0.6s; opacity: 0; }

@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef } from "react";
 import { cn } from "@/lib/utils";
 
 interface ProposalButtonProps {
@@ -15,14 +15,13 @@ const ProposalButton = ({ variant, onClick, yesScale = 1 }: ProposalButtonProps)
   const handleNoHover = () => {
     if (variant === "no") {
       setIsWiggling(true);
-      // Move the button to a random position
-      const maxX = window.innerWidth * 0.3;
-      const maxY = window.innerHeight * 0.2;
+      const maxX = window.innerWidth * 0.35;
+      const maxY = window.innerHeight * 0.25;
       const newX = (Math.random() - 0.5) * maxX;
       const newY = (Math.random() - 0.5) * maxY;
       setNoPosition({ x: newX, y: newY });
       
-      setTimeout(() => setIsWiggling(false), 500);
+      setTimeout(() => setIsWiggling(false), 600);
     }
   };
 
@@ -31,22 +30,25 @@ const ProposalButton = ({ variant, onClick, yesScale = 1 }: ProposalButtonProps)
       <button
         onClick={onClick}
         className={cn(
-          "relative px-8 py-4 rounded-2xl font-bold text-xl",
-          "bg-gradient-to-r from-primary to-primary/80",
-          "text-primary-foreground shadow-soft",
-          "transform transition-all duration-300 ease-out",
-          "hover:shadow-glow hover:scale-110 active:scale-95",
-          "focus:outline-none focus:ring-4 focus:ring-primary/30"
+          "relative px-10 py-5 rounded-full font-extrabold text-xl",
+          "bg-gradient-to-r from-primary via-rose-400 to-coral-400",
+          "text-primary-foreground",
+          "transform transition-all duration-400 ease-out",
+          "hover:shadow-glow active:scale-95",
+          "focus:outline-none focus:ring-4 focus:ring-primary/40",
+          "overflow-hidden group"
         )}
         style={{ 
           transform: `scale(${yesScale})`,
-          transition: "transform 0.3s ease-out"
+          transition: "transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55)",
+          boxShadow: "0 10px 40px -10px hsl(330 85% 60% / 0.5)",
         }}
       >
-        <span className="relative z-10 flex items-center gap-2">
-          YES <span className="text-2xl animate-pulse-heart">💕</span>
+        <span className="relative z-10 flex items-center gap-3 font-body">
+          YES 
+          <span className="text-2xl animate-heartbeat">💖</span>
         </span>
-        <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-primary/20 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300" />
+        <div className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/30 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
       </button>
     );
   }
@@ -57,20 +59,22 @@ const ProposalButton = ({ variant, onClick, yesScale = 1 }: ProposalButtonProps)
       onMouseEnter={handleNoHover}
       onTouchStart={handleNoHover}
       className={cn(
-        "relative px-8 py-4 rounded-2xl font-bold text-xl",
+        "relative px-10 py-5 rounded-full font-bold text-xl font-body",
         "bg-muted text-muted-foreground",
-        "transform transition-all duration-300 ease-out",
-        "hover:bg-muted/80 active:scale-95",
-        "focus:outline-none focus:ring-4 focus:ring-muted/30",
-        isWiggling && "animate-wiggle"
+        "transform transition-all duration-400 ease-out",
+        "hover:bg-muted/70 active:scale-95",
+        "focus:outline-none focus:ring-4 focus:ring-muted/40",
+        "border-2 border-muted-foreground/20",
+        isWiggling && "animate-wiggle-dance"
       )}
       style={{
         transform: `translate(${noPosition.x}px, ${noPosition.y}px)`,
-        transition: "transform 0.3s ease-out",
+        transition: "transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55)",
       }}
     >
-      <span className="flex items-center gap-2">
-        NO <span className="text-2xl">🙈</span>
+      <span className="flex items-center gap-3">
+        NO 
+        <span className="text-2xl">😅</span>
       </span>
     </button>
   );
